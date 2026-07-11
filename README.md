@@ -1,4 +1,3 @@
-# my_first_project
 # 🐍 Snake Game using Python
 
 A simple Snake Game developed using Python. This was one of my first Python projects and helped me improve my programming logic and problem-solving skills.
@@ -17,7 +16,7 @@ A simple Snake Game developed using Python. This was one of my first Python proj
 ## 📂 Project Structure
 
 ```
-my_first_project/
+snake_game_python
 │── README.md
 │── snake_game.py
 ```
